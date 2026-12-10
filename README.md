@@ -38,3 +38,5 @@ Yes, mostly. Using two cut-offs (ratio below 2.39 â†’ Adelie, 2.39 up to 2.91 â†
 Open `penguin_species.ipynb` in Google Colab or Jupyter and choose **Restart & Run All**. The notebook writes `penguin_tools.py` and `test_penguin_tools.py`, runs the tests, and then runs the analysis. It needs `pandas`, `matplotlib` and `pytest`, all of which come with Colab.
 
 To run the tests on their own: `python -m pytest -v test_penguin_tools.py`
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Arbaji/ma719-penguin-species/blob/main/penguin_species.ipynb)
