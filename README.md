@@ -8,6 +8,18 @@ A small data analysis in Python asking whether a single measurement, the ratio o
 
 Can the ratio of bill length to bill depth, on its own, tell which species a penguin is (Adelie, Chinstrap or Gentoo), and how often is it right?
 
+## How the rule works
+
+Each penguin's bill length is divided by its bill depth, and that one number decides the guess:
+
+| Bill length ÷ bill depth | Guessed species |
+|---|---|
+| below 2.39 | Adelie |
+| 2.39 up to 2.91 | Chinstrap |
+| 2.91 or more | Gentoo |
+
+Each cut-off sits halfway between the average ratios of the two neighbouring species (Adelie 2.12, Chinstrap 2.65, Gentoo 3.18). A ratio exactly on a cut-off goes to the higher group.
+
 ## Main finding
 
 Yes, mostly. Using two cut-offs (ratio below 2.39 → Adelie, 2.39 up to 2.91 → Chinstrap, 2.91 or more → Gentoo), the ratio identifies the species correctly for **95.6% of penguins (327 of 342)**. Every mistake is between neighbouring species: no Adelie is ever mistaken for a Gentoo.
